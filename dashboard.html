@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لوحة التحكم — بيت الكيك</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@500;600;700&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="strip">
+  <div class="wrap">
+    <span>لوحة تحكم تجريبية · بيانات وهمية</span>
+    <span>الموقع نموذج عرض من تصميم <b>علامتك</b></span>
+  </div>
+</div>
+
+<header class="main">
+  <div class="wrap">
+    <a class="logo" href="index.html">
+      <span class="cake">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7a1f3d" stroke-width="1.6"><path d="M4 20h16"/><path d="M5 20v-6a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v6"/><path d="M12 8V5"/><circle cx="12" cy="3.5" r="1"/><path d="M5 14c1.5 1 3 1 4 0s2.5-1 4 0 2.5 1 4 0"/></svg>
+      </span>
+      <span><b>بيت الكيك</b><small>BEIT EL CAKE</small></span>
+    </a>
+    <nav class="links">
+      <a href="index.html">الرئيسية</a>
+      <a href="index.html#menu">المنيو</a>
+      <a href="index.html#visit">الزيارة</a>
+      <a class="on" href="dashboard.html">لوحة التحكم</a>
+    </nav>
+    <button class="btn btn-wine btn-sm" data-demo>طلب جديد</button>
+  </div>
+</header>
+
+<div class="dash-top">
+  <div class="wrap">
+    <div>
+      <h1>لوحة التحكم</h1>
+      <p>الجمعة ٢٥ ديسمبر ٢٠٢٦ · آخر تحديث للبيانات ١١:٣٠ ص</p>
+    </div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap">
+      <button class="btn btn-line btn-sm" data-demo>تصدير الطلبات</button>
+      <button class="btn btn-wine btn-sm" data-demo>إضافة منتج للمنيو</button>
+    </div>
+  </div>
+</div>
+
+<section style="padding:28px 0">
+  <div class="wrap">
+    <div class="note" style="margin-bottom:20px">
+      دي لوحة تحكم تجريبية للعرض بس: الأرقام والطلبات وهمية، ومفيش تسجيل دخول حقيقي. أي زرار بيفتح رسالة «ده نموذج عرض».
+    </div>
+
+    <div class="kpis">
+      <div class="kpi"><span>طلبات النهاردة</span><b>٧</b><small>+٢ عن أمس</small></div>
+      <div class="kpi"><span>قيد التحضير</span><b>٣</b><small>تسليم ٤ م</small></div>
+      <div class="kpi"><span>متوسط الطلب</span><b>٤١٠ ج.م</b><small>+٦٪ الشهر ده</small></div>
+      <div class="kpi"><span>إيراد الشهر</span><b>١٨٫٤٠٠ ج.م</b><small>٢٦ طلب</small></div>
+    </div>
+
+    <div class="panel">
+      <h2>طلبات النهاردة</h2>
+      <table class="orders">
+        <thead>
+          <tr><th>رقم</th><th>العميل</th><th>الطلب</th><th>الاستلام</th><th>الحالة</th><th></th></tr>
+        </thead>
+        <tbody>
+          <tr><td>#1042</td><td>طلب هاتف</td><td>تورتة شوكولاتة — ٦ أفراد</td><td>١٢:٣٠ م</td><td><span class="pill ok">تم التسليم</span></td><td><button class="btn btn-line btn-sm" data-demo>تفاصيل</button></td></tr>
+          <tr><td>#1043</td><td>طلب واتساب</td><td>تورتة عيد ميلاد + كتابة</td><td>٢:٠٠ م</td><td><span class="pill wait">قيد التحضير</span></td><td><button class="btn btn-line btn-sm" data-demo>تفاصيل</button></td></tr>
+          <tr><td>#1044</td><td>حجز مسبق</td><td>تورتة فرح — ٣ طوابق</td><td>غدًا ٦:٠٠ م</td><td><span class="pill wait">قيد التحضير</span></td><td><button class="btn btn-line btn-sm" data-demo>تفاصيل</button></td></tr>
+          <tr><td>#1045</td><td>طلب هاتف</td><td>تشيز كيك — ٨ قطع</td><td>٣:٣٠ م</td><td><span class="pill">جديد</span></td><td><button class="btn btn-line btn-sm" data-demo>تفاصيل</button></td></tr>
+          <tr><td>#1046</td><td>طلب واتساب</td><td>علبة كوكيز + كب كيك</td><td>٥:٠٠ م</td><td><span class="pill">جديد</span></td><td><button class="btn btn-line btn-sm" data-demo>تفاصيل</button></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="panel">
+      <h2>آخر ٧ أيام (عدد الطلبات)</h2>
+      <div class="bars">
+        <div><i style="height:38%"></i></div>
+        <div><i style="height:52%"></i></div>
+        <div><i style="height:44%"></i></div>
+        <div><i style="height:70%"></i></div>
+        <div><i style="height:58%"></i></div>
+        <div><i style="height:86%"></i></div>
+        <div><i style="height:64%"></i></div>
+      </div>
+      <div class="bars-lbl"><span>السبت</span><span>الأحد</span><span>الاثنين</span><span>الثلاثاء</span><span>الأربعاء</span><span>الخميس</span><span>الجمعة</span></div>
+    </div>
+
+    <div class="panel">
+      <h2>إدارة المنيو</h2>
+      <div class="menu-rows">
+        <div class="row"><span>تورتة شوكولاتة — ٦ أفراد</span><span>٣٨٠ ج.م</span><button class="btn btn-line btn-sm" data-demo>تعديل</button></div>
+        <div class="row"><span>تورتة ريد فيلفيت</span><span>٤٢٠ ج.م</span><button class="btn btn-line btn-sm" data-demo>تعديل</button></div>
+        <div class="row"><span>تشيز كيك — ٨ قطع</span><span>٢٨٠ ج.م</span><button class="btn btn-line btn-sm" data-demo>تعديل</button></div>
+        <div class="row"><span>علبة كوكيز ١٢ قطعة</span><span>١٥٠ ج.م</span><button class="btn btn-line btn-sm" data-demo>تعديل</button></div>
+        <div class="row"><span>تورتة بالطلب (تصميم خاص)</span><span>من ٥٠٠ ج.م</span><button class="btn btn-line btn-sm" data-demo>تعديل</button></div>
+      </div>
+      <button class="btn btn-wine btn-sm" style="margin-top:16px" data-demo>إضافة منتج جديد</button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year">2026</span> بيت الكيك — أسيوط.</span>
+    <span>الموقع نموذج عرض من تصميم <a href="#" data-demo>علامتك</a></span>
+  </div>
+</footer>
+
+<div class="modal" id="demoModal" role="dialog" aria-modal="true" aria-labelledby="demoTitle">
+  <div class="modal-card">
+    <button class="modal-close" id="modalClose" aria-label="إغلاق">×</button>
+    <span class="tag">نموذج عرض</span>
+    <h3 id="demoTitle">ده نموذج عرض</h3>
+    <p>لوحة التحكم دي جزء من نموذج عرض من تصميم <b>علامتك</b>، والبيانات فيها وهمية. لو عاجبك وعايز حاجة زي كده لنشاطك، كلمنا على واتساب.</p>
+    <div class="acts">
+      <a class="btn btn-wine" href="https://wa.me/201039893016" target="_blank" rel="noopener">واتساب 01039893016</a>
+      <button class="btn btn-line" id="modalClose2">إغلاق</button>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
