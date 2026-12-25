@@ -112,8 +112,8 @@ table.orders td:first-child{color:var(--wine);font-family:"El Messiri"}
 .pill.ok{background:#e8f5ea;color:#3f7a4d}
 .pill.wait{background:#fdf1e2;color:#9a6b23}
 .bars{display:flex;align-items:flex-end;gap:10px;height:120px;margin-top:10px}
-.bars div{flex:1;background:var(--rose-soft);border-radius:8px 8px 0 0;position:relative}
-.bars div i{position:absolute;inset-inline:0;bottom:0;background:var(--rose);border-radius:8px 8px 0 0}
+.bars div{flex:1;background:var(--rose);border-radius:8px 8px 0 0}
+
 .bars-lbl{display:flex;gap:10px;font-size:11px;color:var(--muted);margin-top:6px}
 .bars-lbl span{flex:1;text-align:center}
 .menu-rows .row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px dashed var(--line);font-size:14px}
